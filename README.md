@@ -3,10 +3,11 @@
 ## 🎓 About Me
 - Working as EDI Engineer, focued on mapping creation/amendments (EDIFACT/ANSI) in shipping
 - Student of postgraduate studies called Data Science & Data Engineering on Gdansk's Polytechnic in PL
-- Machine Learning Enthusiast with focus on classification & regression models
-- **Data Science** | **Python** | **scikit-learn**
+- Data Engineer by interest, focusing on getting to know Azure cloud, finding joy in Snowflake and planning to get hands on Databricks
+- **Data Engineering** | **Python** | **SQL** | **Microsoft Azure** | **Snowflake** |
 
 ## 💼 What I'm Working On
+- 📊 created Intermodal Containers Platform - Data Engineering
 - 🔬 Heart Disease Prediction using ML models
 - 📊 Data analysis and EDA projects
 - 🤖 Comparing classification algorithms (Logistic Regression, Random Forest, Gradient Boosting)
@@ -19,6 +20,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)
 
 ## 📚 Featured Projects
+- [**Intermodal Containers Platform**](https://github.com/pkhinc/intermodal-containers-platform) - Platform designed for intermodal containers management.
 - [**Heart Disease Prediction**](https://github.com/pkhinc/heart-disease-prediction) - ML model comparison study using 3 algorithms
 
 
