@@ -22,6 +22,7 @@
 ## 📚 Featured Projects
 - [**Intermodal Containers Platform**](https://github.com/pkhinc/intermodal-containers-platform) - Platform designed for intermodal containers management.
 - [**Heart Disease Prediction**](https://github.com/pkhinc/heart-disease-prediction) - ML model comparison study using 3 algorithms
+- [**Traffic Stress Prediction**](https://github.com/pkhinc/traffic-stress-prediction-snowflake) - End-to-end Data Engineering and Machine Learning project using Snowflake, Python, and Streamlit to predict driver stress levels.
 
 
 ## 📫 How to Reach Me
