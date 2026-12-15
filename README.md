@@ -4,7 +4,7 @@
 - Working as EDI Engineer, focued on mapping creation/amendments (EDIFACT/ANSI) in shipping
 - Student of postgraduate studies called Data Science & Data Engineering on Gdansk's Polytechnic in PL
 - Data Engineer by interest, focusing on getting to know Azure cloud, finding joy in Snowflake and Databricks (Databricks Data Engineer Associate Certification achived)
-- **Data Engineering** | **Python** | **SQL** | **Microsoft Azure** | **Snowflake** |
+- **Data Engineering** | **Python** | **SQL** | **Microsoft Azure** | **Databricks** | **Snowflake** |
 
 ## 💼 What I'm Working On
 - 📊 created Intermodal Containers Platform - Data Engineering
